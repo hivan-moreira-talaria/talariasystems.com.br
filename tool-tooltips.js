@@ -29,6 +29,7 @@
     active = entry;
     entry.panel.hidden = false;
     entry.button.setAttribute('aria-expanded', 'true');
+    entry.button.setAttribute('data-tool-summary-viewed', '');
     position();
   }
 
