@@ -1,0 +1,390 @@
+.talaria-about {
+  --about-width:min(75rem,calc(100% - 6rem));
+  --about-lavender:#c6a8f7;
+  --about-muted:#d2c6df;
+  --about-line:#b392f04c;
+  background:var(--brand-plum)
+}
+
+.talaria-about .container {
+  width:var(--about-width)
+}
+
+.talaria-about main {
+  overflow:hidden;
+  padding-bottom:clamp(3rem,6.2vw,5.75rem);
+  background:radial-gradient(ellipse at 69% 44%,#271735 0,transparent 68%),var(--brand-plum)
+}
+
+.talaria-about-hero {
+  position:relative;
+  isolation:isolate
+}
+
+.talaria-about-hero-inner {
+  min-height:clamp(28rem,36vw,32rem);
+  padding-block:clamp(3.75rem,5.85vw,5.5rem) clamp(3rem,4.7vw,4.25rem)
+}
+
+.talaria-about .eyebrow {
+  margin:0;
+  color:var(--about-lavender);
+  font-weight:600
+}
+
+.talaria-about-hero .eyebrow::before {
+  display:block;
+  width:2.25rem;
+  height:2px;
+  margin-bottom:.85rem;
+  background:var(--about-lavender);
+  content:""
+}
+
+.talaria-about h1 {
+  max-width:min(100%,43rem);
+  margin:1.05rem 0 1.95rem;
+  color:var(--text);
+  font:400 clamp(1.85rem,3.5vw,3rem)/1.35 var(--display);
+  letter-spacing:-.025em;
+  overflow-wrap:break-word
+}
+
+.talaria-about h1 span {
+  display:block;
+  color:var(--about-lavender)
+}
+
+.talaria-about-lead {
+  max-width:min(30rem,100%);
+  margin:0;
+  color:var(--about-muted);
+  font-size:clamp(1rem,1.32vw,1.125rem);
+  line-height:1.55
+}
+
+.talaria-about-hero-art {
+  position:absolute;
+  inset:0 max(0px,calc((100% - 92rem) / 2)) auto auto;
+  z-index:-1;
+  width:min(67.5%,66rem);
+  margin:0;
+  mask-image:linear-gradient(90deg,transparent,#000 40%)
+}
+
+.talaria-about-hero-art img {
+  display:block;
+  width:100%;
+  height:auto;
+  mask-image:linear-gradient(180deg,transparent,#000 13% 71%,transparent)
+}
+
+.talaria-about-identity {
+  position:relative
+}
+
+.talaria-about-direction {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);
+  grid-template-rows:auto 1fr;
+  align-items:start;
+  min-height:clamp(19rem,27vw,23.125rem);
+  column-gap:clamp(1.5rem,3.05vw,3.25rem);
+  margin:0;
+  padding:clamp(1.6rem,3.35vw,3rem) clamp(1.5rem,2.85vw,2.75rem);
+  border:1px solid #765694;
+  border-radius:clamp(.95rem,1.6vw,1.45rem);
+  background:radial-gradient(ellipse at 0 0,#37264d 0,transparent 69%),#21162d
+}
+
+.talaria-about-direction::before {
+  position:absolute;
+  top:-1px;
+  left:clamp(1.5rem,2.85vw,2.75rem);
+  width:min(28%,15.5rem);
+  height:1px;
+  background:linear-gradient(90deg,#c1a0ff,#c1a0ff55);
+  content:""
+}
+
+.talaria-about-direction dd {
+  margin:0;
+  color:var(--about-muted);
+  line-height:1.55
+}
+
+.talaria-about-purpose {
+  grid-row:span 2;
+  align-self:stretch;
+  padding-inline-end:clamp(1.5rem,3.15vw,3rem);
+  border-inline-end:1px solid var(--about-line)
+}
+
+.talaria-about-purpose dd {
+  max-width:17em;
+  margin-top:1.1rem;
+  color:var(--text);
+  font:400 clamp(1.35rem,2.32vw,2rem)/1.45 var(--display);
+  letter-spacing:-.02em;
+  overflow-wrap:break-word
+}
+
+.talaria-about-mission dt,
+.talaria-about-vision dt {
+  margin-bottom:.5rem;
+  color:var(--about-lavender);
+  font-size:clamp(1.15rem,1.74vw,1.5rem);
+  font-weight:600;
+  line-height:1.25
+}
+
+.talaria-about-vision {
+  margin-top:1rem;
+  padding-top:1rem;
+  border-top:1px solid var(--about-line)
+}
+
+.talaria-about-values,
+.talaria-about-manifesto {
+  margin-top:clamp(3.5rem,7.5vw,7.5rem)
+}
+
+.talaria-about-values {
+  --values-shade:linear-gradient(90deg,#1510224d 0%,#1510228c 51%,#151022b5 62% 84%,#15102212 100%);
+  padding:clamp(1.65rem,4.3vw,4.25rem);
+  padding-bottom:7rem;
+  border:1px solid #9273b1;
+  border-radius:clamp(.95rem,1.6vw,1.45rem);
+  background:var(--values-shade),url("../assets/ilustracoes/talaria-valores.webp") center bottom / cover no-repeat var(--brand-plum)
+}
+
+.talaria-about-values h2,
+.talaria-about-manifesto-heading h2 {
+  margin:0;
+  color:var(--text);
+  font:400 clamp(1.7rem,2.8vw,2.6rem)/1.25 var(--display);
+  letter-spacing:-.025em
+}
+
+.talaria-about-values h2 {
+  margin-bottom:clamp(1.3rem,2.4vw,2.3rem)
+}
+
+.talaria-about-values-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(1rem,1.75vw,1.65rem) clamp(1.6rem,5vw,4.75rem);
+  max-width:min(57rem,84%);
+  margin:0
+}
+
+.talaria-about-values-list > div {
+  padding-top:.75rem;
+  border-top:1px solid #c6a8f766
+}
+
+.talaria-about-values-list dt {
+  margin-bottom:.6rem;
+  color:#ead8ff;
+  font-size:clamp(1.02rem,1.35vw,1.2rem);
+  font-weight:600;
+  line-height:1.35
+}
+
+.talaria-about-values-list dd {
+  margin:0;
+  color:#e6daef;
+  line-height:1.6
+}
+
+.talaria-about-manifesto-panel {
+  overflow:hidden;
+  border:1px solid #765694;
+  border-radius:clamp(.95rem,1.6vw,1.45rem);
+  background:#20152c
+}
+
+.talaria-about-manifesto-heading {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:clamp(1.75rem,4.5vw,4.75rem);
+  background:linear-gradient(115deg,#322140,#251830 58%,#20152c)
+}
+
+.talaria-about-manifesto-heading::before,
+.talaria-about-manifesto-heading::after {
+  position:absolute;
+  top:-22%;
+  right:-16%;
+  z-index:-1;
+  width:66%;
+  aspect-ratio:2.35;
+  border:1px solid #b392f044;
+  border-radius:50%;
+  transform:rotate(-22deg);
+  pointer-events:none;
+  content:""
+}
+
+.talaria-about-manifesto-heading::after {
+  top:8%;
+  right:-19%;
+  width:72%;
+  border-color:#b392f029
+}
+
+.talaria-about-manifesto-disclosure summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:1.05rem clamp(1.75rem,4.5vw,4.75rem);
+  border-top:1px solid var(--about-line);
+  background:#2c1c3a;
+  color:var(--about-lavender);
+  font-weight:600;
+  list-style:none;
+  cursor:pointer
+}
+
+.talaria-about-manifesto-disclosure summary::-webkit-details-marker {
+  display:none
+}
+
+.talaria-about-manifesto-disclosure summary:hover {
+  background:#362448;
+  color:var(--text)
+}
+
+.talaria-about-manifesto-disclosure summary:focus-visible {
+  outline-offset:-4px
+}
+
+.talaria-about-manifesto-disclosure summary::after {
+  flex:none;
+  width:.55rem;
+  height:.55rem;
+  margin:.2rem;
+  border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor;
+  transform:translateY(-.13rem) rotate(45deg);
+  content:""
+}
+
+.talaria-about-manifesto-disclosure[open] summary::after {
+  transform:translateY(.13rem) rotate(225deg)
+}
+
+.talaria-about-manifesto-prose {
+  width:min(100% - 3.5rem,63ch);
+  margin-inline:auto;
+  padding-block:clamp(2rem,5vw,4.25rem);
+  color:var(--about-muted);
+  font-size:clamp(1rem,1.35vw,1.15rem);
+  line-height:1.8
+}
+
+.talaria-about-manifesto-definition {
+  margin-block:1.6rem;
+  padding:1rem 1.2rem;
+  border-inline-start:2px solid var(--accent);
+  background:#2c1c39
+}
+
+.talaria-about-manifesto-definition p:last-child,
+.talaria-about-manifesto-ending {
+  margin-bottom:0;
+  color:var(--text);
+  font-weight:600
+}
+
+@media(min-width:92rem) {
+  .talaria-about-hero-art {
+    mask-image:linear-gradient(90deg,transparent,#000 40% 91%,transparent)
+  }
+}
+
+@media(max-width:55rem) {
+  .talaria-about {
+    --about-width:calc(100% - 3.5rem)
+  }
+
+  .talaria-about-hero-inner {
+    min-height:0;
+    padding-block:3rem 0
+  }
+
+  .talaria-about h1 {
+    max-width:26ch;
+    margin-bottom:1.4rem;
+    font-size:clamp(1.85rem,5.6vw,2.7rem)
+  }
+
+  .talaria-about-hero-art {
+    position:relative;
+    inset:auto;
+    width:min(100%,42rem);
+    margin:-.5rem 0 -1.75rem auto;
+    mask-image:none
+  }
+
+  .talaria-about-hero-art img {
+    mask-image:linear-gradient(180deg,transparent,#000 23% 70%,transparent)
+  }
+
+  .talaria-about-direction {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto;
+    row-gap:1.15rem;
+    min-height:0
+  }
+
+  .talaria-about-purpose {
+    grid-row:auto;
+    padding-inline-end:0;
+    border-inline-end:0
+  }
+
+  .talaria-about-purpose dd {
+    max-width:20em
+  }
+
+  .talaria-about-values {
+    --values-shade:linear-gradient(90deg,#151022c9 0%,#151022be 65%,#151022b6 100%);
+    padding-bottom:4.5rem;
+    background-position:center,right bottom
+  }
+
+  .talaria-about-values-list {
+    max-width:none
+  }
+
+  .talaria-about-manifesto-heading::before,
+  .talaria-about-manifesto-heading::after {
+    top:auto;
+    bottom:-14%;
+    right:-20%;
+    opacity:.65
+  }
+
+  .talaria-about-mission,
+  .talaria-about-vision {
+    margin:0;
+    padding-top:1.15rem;
+    border-top:1px solid var(--about-line)
+  }
+}
+
+@media(max-width:39rem) {
+  .talaria-about {
+    --about-width:calc(100% - 2.5rem)
+  }
+}
+
+@media(max-width:29rem) {
+  .talaria-about-values-list {
+    grid-template-columns:minmax(0,1fr)
+  }
+}
