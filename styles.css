@@ -299,6 +299,19 @@ h1,h2,h3,p {
   background:linear-gradient(125deg,#f0d8ff,#caa8ff);
   box-shadow:0 .5rem 1.85rem #b392f058
 }
+.nav-audio {
+  border-color:#b392f075;
+  border-radius:2rem;
+  background:transparent;
+  color:var(--text);
+  box-shadow:none
+}
+.nav-audio:hover {
+  border-color:var(--accent);
+  background:var(--brand-panel);
+  color:var(--text);
+  box-shadow:none
+}
 .text-link {
   display:inline-block;
   color:var(--text);
@@ -1483,7 +1496,7 @@ a.tool-logo-link--chronos:hover {background:#e8c8790d;border-color:#e8c8794d}
   .menu-toggle[aria-expanded="true"] .menu-lines {
     transform:rotate(90deg)
   }
-  .header-contact {
+  .header-contact,.nav-audio {
     min-height:2.75rem;
     margin-top:.25rem
   }
